@@ -192,6 +192,12 @@ const CARDS = [
   { id: "EP-020_N", name: "EP-020 N", rarity: "N", series: "promo", image: "images/cards/EP-020_N.webp" },
   { id: "EP-021_N", name: "EP-021 N", rarity: "N", series: "promo", image: "images/cards/EP-021_N.webp" },
   { id: "EP-022_N", name: "EP-022 N", rarity: "N", series: "promo", image: "images/cards/EP-022_N.webp" },
+  { id: "EP-023_N", name: "EP-023 N", rarity: "N", series: "promo", image: "images/cards/EP-023_N.webp" },
+  { id: "EP-024_N", name: "EP-024 N", rarity: "N", series: "promo", image: "images/cards/EP-024_N.webp" },
+  { id: "EP-025_N", name: "EP-025 N", rarity: "N", series: "promo", image: "images/cards/EP-025_N.webp" },
+  { id: "EP-026_N", name: "EP-026 N", rarity: "N", series: "promo", image: "images/cards/EP-026_N.webp" },
+  { id: "EP-027_N", name: "EP-027 N", rarity: "N", series: "promo", image: "images/cards/EP-027_N.webp" },
+  { id: "EP-028_N", name: "EP-028 N", rarity: "N", series: "promo", image: "images/cards/EP-028_N.webp" },
   { id: "EP-029_R", name: "EP-029 R", rarity: "R", series: "promo", image: "images/cards/EP-029_R.webp" },
   { id: "EP-030_R", name: "EP-030 R", rarity: "R", series: "promo", image: "images/cards/EP-030_R.webp" },
   { id: "EP-031_R", name: "EP-031 R", rarity: "R", series: "promo", image: "images/cards/EP-031_R.webp" },
@@ -202,6 +208,8 @@ const CARDS = [
   { id: "EP-036_R", name: "EP-036 R", rarity: "R", series: "promo", image: "images/cards/EP-036_R.webp" },
   { id: "EP-037_N", name: "EP-037 N", rarity: "N", series: "promo", image: "images/cards/EP-037_N.webp" },
   { id: "EP-038_N", name: "EP-038 N", rarity: "N", series: "promo", image: "images/cards/EP-038_N.webp" },
+  { id: "EP-039_R", name: "EP-039 R", rarity: "R", series: "promo", image: "images/cards/EP-039_R.webp" },
+  { id: "EP-040_R", name: "EP-040 R", rarity: "R", series: "promo", image: "images/cards/EP-040_R.webp" },
   { id: "EP-042_PR", name: "EP-042 PR", rarity: "PR", series: "promo", image: "images/cards/EP-042_PR.webp" },
 
   // ========================================
