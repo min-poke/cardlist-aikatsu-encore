@@ -210,6 +210,7 @@ const CARDS = [
   { id: "EP-038_N", name: "EP-038 N", rarity: "N", series: "promo", image: "images/cards/EP-038_N.webp" },
   { id: "EP-039_R", name: "EP-039 R", rarity: "R", series: "promo", image: "images/cards/EP-039_R.webp" },
   { id: "EP-040_R", name: "EP-040 R", rarity: "R", series: "promo", image: "images/cards/EP-040_R.webp" },
+  { id: "EP-041_R", name: "EP-041 R", rarity: "R", series: "promo", image: "images/cards/EP-041_R.webp" },
   { id: "EP-042_PR", name: "EP-042 PR", rarity: "PR", series: "promo", image: "images/cards/EP-042_PR.webp" },
 
   // ========================================
