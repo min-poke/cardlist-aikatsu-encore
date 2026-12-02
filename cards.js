@@ -146,10 +146,36 @@ const CARDS = [
   { id: "E1-84_N", name: "E1-84 N", rarity: "N", series: "1", image: "images/cards/E1-84_N.webp" },
   { id: "E1-85_N", name: "E1-85 N", rarity: "N", series: "1", image: "images/cards/E1-85_N.webp" },
 
+
   // ========================================
-  // E2
+  // E2（通常カード 21枚）
   // ========================================
-  // ここにE2のカードを追加
+
+  { id: "E2-04_R", name: "E2-04 R", rarity: "R", series: "2", image: "images/cards/E2-04_R.webp" },
+  { id: "E2-05_R", name: "E2-05 R", rarity: "R", series: "2", image: "images/cards/E2-05_R.webp" },
+  { id: "E2-06_R", name: "E2-06 R", rarity: "R", series: "2", image: "images/cards/E2-06_R.webp" },
+  { id: "E2-07_R", name: "E2-07 R", rarity: "R", series: "2", image: "images/cards/E2-07_R.webp" },
+  { id: "E2-11_R", name: "E2-11 R", rarity: "R", series: "2", image: "images/cards/E2-11_R.webp" },
+  { id: "E2-12_R", name: "E2-12 R", rarity: "R", series: "2", image: "images/cards/E2-12_R.webp" },
+
+  { id: "E2-42_PR", name: "E2-42 PR", rarity: "PR", series: "2", image: "images/cards/E2-42_PR.webp" },
+  { id: "E2-43_PR", name: "E2-43 PR", rarity: "PR", series: "2", image: "images/cards/E2-43_PR.webp" },
+  { id: "E2-44_PR", name: "E2-44 PR", rarity: "PR", series: "2", image: "images/cards/E2-44_PR.webp" },
+  { id: "E2-45_PR", name: "E2-45 PR", rarity: "PR", series: "2", image: "images/cards/E2-45_PR.webp" },
+  { id: "E2-46_PR", name: "E2-46 PR", rarity: "PR", series: "2", image: "images/cards/E2-46_PR.webp" },
+
+  { id: "E2-58_N", name: "E2-58 N", rarity: "N", series: "2", image: "images/cards/E2-58_N.webp" },
+  { id: "E2-59_N", name: "E2-59 N", rarity: "N", series: "2", image: "images/cards/E2-59_N.webp" },
+  { id: "E2-60_N", name: "E2-60 N", rarity: "N", series: "2", image: "images/cards/E2-60_N.webp" },
+
+  { id: "E2-66_PR", name: "E2-66 PR", rarity: "PR", series: "2", image: "images/cards/E2-66_PR.webp" },
+  { id: "E2-67_PR", name: "E2-67 PR", rarity: "PR", series: "2", image: "images/cards/E2-67_PR.webp" },
+  { id: "E2-68_PR", name: "E2-68 PR", rarity: "PR", series: "2", image: "images/cards/E2-68_PR.webp" },
+  { id: "E2-69_PR", name: "E2-69 PR", rarity: "PR", series: "2", image: "images/cards/E2-69_PR.webp" },
+  { id: "E2-70_PR", name: "E2-70 PR", rarity: "PR", series: "2", image: "images/cards/E2-70_PR.webp" },
+  { id: "E2-71_PR", name: "E2-71 PR", rarity: "PR", series: "2", image: "images/cards/E2-71_PR.webp" },
+  { id: "E2-72_PR", name: "E2-72 PR", rarity: "PR", series: "2", image: "images/cards/E2-72_PR.webp" },
+
 
   // ========================================
   // E3
@@ -238,4 +264,9 @@ const CARDS = [
   { id: "E1-36_PR_p1", name: "E1-36 PR パラレル", rarity: "PR", series: "1", image: "images/cards/E1-36_PR_p1.webp", parallel: true },
 
   { id: "E1-50_ER_p1", name: "E1-50 ER パラレル", rarity: "ER", series: "1", image: "images/cards/E1-50_ER_p1.webp", parallel: true },
+
+  
+  // E2 パラレル
+  { id: "E2-40_ER_p1", name: "E2-40 ER パラレル", rarity: "ER", series: "2", image: "images/cards/E2-40_ER_p1.webp", parallel: true },
+
 ];
