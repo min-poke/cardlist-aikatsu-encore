@@ -95,13 +95,16 @@ function getSeriesLabel(series) {
  * CARDSの配列順は共有URLのカードindexに使うため変更しない。
  * 表示時のみ、通常カードの直後に対応するパラレルカードを挿入する。
  */
+
 function getCardsForTab(tab) {
   const normalCards = getNormalCards().filter(card =>
     tab === "all" || String(card.series) === String(tab)
   );
 
   const result = [];
+  const displayedParallelIds = new Set();
 
+  // 通常カードと、対応するパラレルを表示
   normalCards.forEach(card => {
     const parallelCard = showParallel
       ? CARDS.find(candidate =>
@@ -113,36 +116,63 @@ function getCardsForTab(tab) {
     [card, ...(parallelCard ? [parallelCard] : [])].forEach(candidate => {
       const count = getCardCount(candidate.id);
 
-      // 選択なしは該当カードなし。全選択時は全種類が選択済み。
       if (!countFilters.has(String(count === 3 ? "3plus" : count))) return;
       if (!rarityFilters.has(String(candidate.rarity))) return;
 
       result.push(candidate);
+
+      if (candidate.parallel) {
+        displayedParallelIds.add(candidate.id);
+      }
     });
   });
 
+  // 対応する通常カードがないパラレルを単独表示
+  if (showParallel) {
+    const standaloneParallelCards = CARDS.filter(card =>
+      card.parallel === true &&
+      String(card.series) === String(tab === "all" ? card.series : tab) &&
+      !normalCards.some(normal =>
+        normal.id === getParallelBaseId(card)
+      ) &&
+      !displayedParallelIds.has(card.id)
+    );
+
+    standaloneParallelCards.forEach(card => {
+      const count = getCardCount(card.id);
+
+      if (!countFilters.has(String(count === 3 ? "3plus" : count))) return;
+      if (!rarityFilters.has(String(card.rarity))) return;
+
+      result.push(card);
+    });
+  }
+
   return result;
 }
+
+
 
 function getCardsForStats(tab = getActiveTab()) {
   let cards = getNormalCards();
 
   if (tab !== "all") {
-    cards = cards.filter(
-      card => String(card.series) === String(tab)
+    cards = cards.filter(card =>
+      String(card.series) === String(tab)
     );
   }
 
-  // パラレル表示設定を集計にも反映
   if (showParallel) {
     const baseIds = new Set(cards.map(card => card.id));
 
+    const parallelCards = CARDS.filter(card =>
+      card.parallel === true &&
+      String(card.series) === String(tab === "all" ? card.series : tab)
+    );
+
     cards = [
       ...cards,
-      ...CARDS.filter(card =>
-        card.parallel === true &&
-        baseIds.has(getParallelBaseId(card))
-      )
+      ...parallelCards
     ];
   }
 
