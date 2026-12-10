@@ -150,7 +150,9 @@ const CARDS = [
   // ========================================
   // E2（通常カード 21枚）
   // ========================================
-
+  { id: "E2-01_PR", name: "E2-01 PR", rarity: "PR", series: "2", image: "images/cards/E2-01_PR.webp" },
+  { id: "E2-02_PR", name: "E2-02 PR", rarity: "PR", series: "2", image: "images/cards/E2-02_PR.webp" },
+  { id: "E2-03_PR", name: "E2-03 PR", rarity: "PR", series: "2", image: "images/cards/E2-03_PR.webp" },
   { id: "E2-04_R", name: "E2-04 R", rarity: "R", series: "2", image: "images/cards/E2-04_R.webp" },
   { id: "E2-05_R", name: "E2-05 R", rarity: "R", series: "2", image: "images/cards/E2-05_R.webp" },
   { id: "E2-06_R", name: "E2-06 R", rarity: "R", series: "2", image: "images/cards/E2-06_R.webp" },
@@ -165,7 +167,8 @@ const CARDS = [
   { id: "E2-15_N", name: "E2-15 N", rarity: "N", series: "2", image: "images/cards/E2-15_N.webp" },
   { id: "E2-16_N", name: "E2-16 N", rarity: "N", series: "2", image: "images/cards/E2-16_N.webp" },
   { id: "E2-17_N", name: "E2-17 N", rarity: "N", series: "2", image: "images/cards/E2-17_N.webp" },
-
+  { id: "E2-19_PR", name: "E2-19 PR", rarity: "PR", series: "2", image: "images/cards/E2-19_PR.webp" },
+  { id: "E2-20_PR", name: "E2-20 PR", rarity: "PR", series: "2", image: "images/cards/E2-20_PR.webp" },
   { id: "E2-21_R", name: "E2-21 R", rarity: "R", series: "2", image: "images/cards/E2-21_R.webp" },
   { id: "E2-22_R", name: "E2-22 R", rarity: "R", series: "2", image: "images/cards/E2-22_R.webp" },
   { id: "E2-23_R", name: "E2-23 R", rarity: "R", series: "2", image: "images/cards/E2-23_R.webp" },
