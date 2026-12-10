@@ -194,7 +194,8 @@ const CARDS = [
   { id: "E2-44_PR", name: "E2-44 PR", rarity: "PR", series: "2", image: "images/cards/E2-44_PR.webp" },
   { id: "E2-45_PR", name: "E2-45 PR", rarity: "PR", series: "2", image: "images/cards/E2-45_PR.webp" },
   { id: "E2-46_PR", name: "E2-46 PR", rarity: "PR", series: "2", image: "images/cards/E2-46_PR.webp" },
- 
+  { id: "E2-47_PR", name: "E2-47 PR", rarity: "PR", series: "2", image: "images/cards/E2-47_PR.webp" },
+  { id: "E2-48_PR", name: "E2-48 PR", rarity: "PR", series: "2", image: "images/cards/E2-48_PR.webp" },
   { id: "E2-49_R", name: "E2-49 R", rarity: "R", series: "2", image: "images/cards/E2-49_R.webp" },
   { id: "E2-50_R", name: "E2-50 R", rarity: "R", series: "2", image: "images/cards/E2-50_R.webp" },
   { id: "E2-51_R", name: "E2-51 R", rarity: "R", series: "2", image: "images/cards/E2-51_R.webp" },
