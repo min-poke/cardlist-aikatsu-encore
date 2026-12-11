@@ -153,6 +153,7 @@ const CARDS = [
   { id: "E2-01_PR", name: "E2-01 PR", rarity: "PR", series: "2", image: "images/cards/E2-01_PR.webp" },
   { id: "E2-02_PR", name: "E2-02 PR", rarity: "PR", series: "2", image: "images/cards/E2-02_PR.webp" },
   { id: "E2-03_PR", name: "E2-03 PR", rarity: "PR", series: "2", image: "images/cards/E2-03_PR.webp" },
+
   { id: "E2-04_R", name: "E2-04 R", rarity: "R", series: "2", image: "images/cards/E2-04_R.webp" },
   { id: "E2-05_R", name: "E2-05 R", rarity: "R", series: "2", image: "images/cards/E2-05_R.webp" },
   { id: "E2-06_R", name: "E2-06 R", rarity: "R", series: "2", image: "images/cards/E2-06_R.webp" },
@@ -162,13 +163,18 @@ const CARDS = [
   { id: "E2-10_R", name: "E2-10 R", rarity: "R", series: "2", image: "images/cards/E2-10_R.webp" },
   { id: "E2-11_R", name: "E2-11 R", rarity: "R", series: "2", image: "images/cards/E2-11_R.webp" },
   { id: "E2-12_R", name: "E2-12 R", rarity: "R", series: "2", image: "images/cards/E2-12_R.webp" },
+
   { id: "E2-13_N", name: "E2-13 N", rarity: "N", series: "2", image: "images/cards/E2-13_N.webp" },
   { id: "E2-14_N", name: "E2-14 N", rarity: "N", series: "2", image: "images/cards/E2-14_N.webp" },
   { id: "E2-15_N", name: "E2-15 N", rarity: "N", series: "2", image: "images/cards/E2-15_N.webp" },
   { id: "E2-16_N", name: "E2-16 N", rarity: "N", series: "2", image: "images/cards/E2-16_N.webp" },
   { id: "E2-17_N", name: "E2-17 N", rarity: "N", series: "2", image: "images/cards/E2-17_N.webp" },
+
+  { id: "E2-18_ER", name: "E2-18 ER", rarity: "ER", series: "2", image: "images/cards/E2-18_ER.webp" },
+
   { id: "E2-19_PR", name: "E2-19 PR", rarity: "PR", series: "2", image: "images/cards/E2-19_PR.webp" },
   { id: "E2-20_PR", name: "E2-20 PR", rarity: "PR", series: "2", image: "images/cards/E2-20_PR.webp" },
+
   { id: "E2-21_R", name: "E2-21 R", rarity: "R", series: "2", image: "images/cards/E2-21_R.webp" },
   { id: "E2-22_R", name: "E2-22 R", rarity: "R", series: "2", image: "images/cards/E2-22_R.webp" },
   { id: "E2-23_R", name: "E2-23 R", rarity: "R", series: "2", image: "images/cards/E2-23_R.webp" },
@@ -179,6 +185,7 @@ const CARDS = [
   { id: "E2-28_R", name: "E2-28 R", rarity: "R", series: "2", image: "images/cards/E2-28_R.webp" },
   { id: "E2-29_R", name: "E2-29 R", rarity: "R", series: "2", image: "images/cards/E2-29_R.webp" },
   { id: "E2-30_R", name: "E2-30 R", rarity: "R", series: "2", image: "images/cards/E2-30_R.webp" },
+
   { id: "E2-31_N", name: "E2-31 N", rarity: "N", series: "2", image: "images/cards/E2-31_N.webp" },
   { id: "E2-32_N", name: "E2-32 N", rarity: "N", series: "2", image: "images/cards/E2-32_N.webp" },
   { id: "E2-33_N", name: "E2-33 N", rarity: "N", series: "2", image: "images/cards/E2-33_N.webp" },
@@ -188,7 +195,10 @@ const CARDS = [
   { id: "E2-37_N", name: "E2-37 N", rarity: "N", series: "2", image: "images/cards/E2-37_N.webp" },
   { id: "E2-38_N", name: "E2-38 N", rarity: "N", series: "2", image: "images/cards/E2-38_N.webp" },
   { id: "E2-39_N", name: "E2-39 N", rarity: "N", series: "2", image: "images/cards/E2-39_N.webp" },
-  
+
+  { id: "E2-40_ER", name: "E2-40 ER", rarity: "ER", series: "2", image: "images/cards/E2-40_ER.webp" },
+  { id: "E2-41_ER", name: "E2-41 ER", rarity: "ER", series: "2", image: "images/cards/E2-41_ER.webp" },
+
   { id: "E2-42_PR", name: "E2-42 PR", rarity: "PR", series: "2", image: "images/cards/E2-42_PR.webp" },
   { id: "E2-43_PR", name: "E2-43 PR", rarity: "PR", series: "2", image: "images/cards/E2-43_PR.webp" },
   { id: "E2-44_PR", name: "E2-44 PR", rarity: "PR", series: "2", image: "images/cards/E2-44_PR.webp" },
@@ -196,12 +206,14 @@ const CARDS = [
   { id: "E2-46_PR", name: "E2-46 PR", rarity: "PR", series: "2", image: "images/cards/E2-46_PR.webp" },
   { id: "E2-47_PR", name: "E2-47 PR", rarity: "PR", series: "2", image: "images/cards/E2-47_PR.webp" },
   { id: "E2-48_PR", name: "E2-48 PR", rarity: "PR", series: "2", image: "images/cards/E2-48_PR.webp" },
+
   { id: "E2-49_R", name: "E2-49 R", rarity: "R", series: "2", image: "images/cards/E2-49_R.webp" },
   { id: "E2-50_R", name: "E2-50 R", rarity: "R", series: "2", image: "images/cards/E2-50_R.webp" },
   { id: "E2-51_R", name: "E2-51 R", rarity: "R", series: "2", image: "images/cards/E2-51_R.webp" },
   { id: "E2-52_R", name: "E2-52 R", rarity: "R", series: "2", image: "images/cards/E2-52_R.webp" },
   { id: "E2-53_R", name: "E2-53 R", rarity: "R", series: "2", image: "images/cards/E2-53_R.webp" },
   { id: "E2-54_R", name: "E2-54 R", rarity: "R", series: "2", image: "images/cards/E2-54_R.webp" },
+
   { id: "E2-55_N", name: "E2-55 N", rarity: "N", series: "2", image: "images/cards/E2-55_N.webp" },
   { id: "E2-56_N", name: "E2-56 N", rarity: "N", series: "2", image: "images/cards/E2-56_N.webp" },
   { id: "E2-57_N", name: "E2-57 N", rarity: "N", series: "2", image: "images/cards/E2-57_N.webp" },
@@ -211,7 +223,10 @@ const CARDS = [
   { id: "E2-61_N", name: "E2-61 N", rarity: "N", series: "2", image: "images/cards/E2-61_N.webp" },
   { id: "E2-62_N", name: "E2-62 N", rarity: "N", series: "2", image: "images/cards/E2-62_N.webp" },
   { id: "E2-63_N", name: "E2-63 N", rarity: "N", series: "2", image: "images/cards/E2-63_N.webp" },
-  
+
+  { id: "E2-64_ER", name: "E2-64 ER", rarity: "ER", series: "2", image: "images/cards/E2-64_ER.webp" },
+  { id: "E2-65_ER", name: "E2-65 ER", rarity: "ER", series: "2", image: "images/cards/E2-65_ER.webp" },
+
   { id: "E2-66_PR", name: "E2-66 PR", rarity: "PR", series: "2", image: "images/cards/E2-66_PR.webp" },
   { id: "E2-67_PR", name: "E2-67 PR", rarity: "PR", series: "2", image: "images/cards/E2-67_PR.webp" },
   { id: "E2-68_PR", name: "E2-68 PR", rarity: "PR", series: "2", image: "images/cards/E2-68_PR.webp" },
@@ -219,18 +234,22 @@ const CARDS = [
   { id: "E2-70_PR", name: "E2-70 PR", rarity: "PR", series: "2", image: "images/cards/E2-70_PR.webp" },
   { id: "E2-71_PR", name: "E2-71 PR", rarity: "PR", series: "2", image: "images/cards/E2-71_PR.webp" },
   { id: "E2-72_PR", name: "E2-72 PR", rarity: "PR", series: "2", image: "images/cards/E2-72_PR.webp" },
+
   { id: "E2-73_R", name: "E2-73 R", rarity: "R", series: "2", image: "images/cards/E2-73_R.webp" },
   { id: "E2-74_R", name: "E2-74 R", rarity: "R", series: "2", image: "images/cards/E2-74_R.webp" },
   { id: "E2-75_R", name: "E2-75 R", rarity: "R", series: "2", image: "images/cards/E2-75_R.webp" },
   { id: "E2-76_R", name: "E2-76 R", rarity: "R", series: "2", image: "images/cards/E2-76_R.webp" },
   { id: "E2-77_R", name: "E2-77 R", rarity: "R", series: "2", image: "images/cards/E2-77_R.webp" },
   { id: "E2-78_R", name: "E2-78 R", rarity: "R", series: "2", image: "images/cards/E2-78_R.webp" },
+
   { id: "E2-79_N", name: "E2-79 N", rarity: "N", series: "2", image: "images/cards/E2-79_N.webp" },
   { id: "E2-80_N", name: "E2-80 N", rarity: "N", series: "2", image: "images/cards/E2-80_N.webp" },
   { id: "E2-81_N", name: "E2-81 N", rarity: "N", series: "2", image: "images/cards/E2-81_N.webp" },
   { id: "E2-82_N", name: "E2-82 N", rarity: "N", series: "2", image: "images/cards/E2-82_N.webp" },
   { id: "E2-83_N", name: "E2-83 N", rarity: "N", series: "2", image: "images/cards/E2-83_N.webp" },
   { id: "E2-84_N", name: "E2-84 N", rarity: "N", series: "2", image: "images/cards/E2-84_N.webp" },
+
+  { id: "E2-85_ER", name: "E2-85 ER", rarity: "ER", series: "2", image: "images/cards/E2-85_ER.webp" },
 
   // ========================================
   // E3
@@ -312,7 +331,6 @@ const CARDS = [
   { id: "E1-30_ER_p1", name: "E1-30 ER パラレル", rarity: "ER", series: "1", image: "images/cards/E1-30_ER_p1.webp", parallel: true },
   { id: "E1-31_ER_p1", name: "E1-31 ER パラレル", rarity: "ER", series: "1", image: "images/cards/E1-31_ER_p1.webp", parallel: true },
   { id: "E1-32_ER_p1", name: "E1-32 ER パラレル", rarity: "ER", series: "1", image: "images/cards/E1-32_ER_p1.webp", parallel: true },
-
   { id: "E1-33_PR_p1", name: "E1-33 PR パラレル", rarity: "PR", series: "1", image: "images/cards/E1-33_PR_p1.webp", parallel: true },
   { id: "E1-34_PR_p1", name: "E1-34 PR パラレル", rarity: "PR", series: "1", image: "images/cards/E1-34_PR_p1.webp", parallel: true },
   { id: "E1-35_PR_p1", name: "E1-35 PR パラレル", rarity: "PR", series: "1", image: "images/cards/E1-35_PR_p1.webp", parallel: true },
