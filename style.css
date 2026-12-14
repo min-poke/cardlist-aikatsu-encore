@@ -776,18 +776,17 @@ header h1 {
   border: 2px solid rgba(255, 255, 255, 0.9);
   border-radius: 50%;
   background: var(--menu-pink);
-  box-shadow: 0 3px 10px rgba(120, 40, 85, 0.24);
+  box-shadow: none !important;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   transition:
     background 0.25s ease,
-    box-shadow 0.25s ease,
     transform 0.2s ease;
 }
 
 #navArea .toggle_btn:hover {
   background: var(--menu-dark);
-  box-shadow: 0 4px 14px rgba(120, 40, 85, 0.32);
+  box-shadow: none !important;
 }
 
 #navArea .toggle_btn:active {
@@ -795,8 +794,8 @@ header h1 {
 }
 
 #navArea .toggle_btn:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 3px;
+  outline: none;
+  box-shadow: none !important;
 }
 
 /* ハンバーガーの3本線 */
@@ -877,7 +876,7 @@ header h1 {
   overflow-y: auto;
   overscroll-behavior: contain;
   background: var(--menu-bg);
-  box-shadow: -8px 0 28px rgba(70, 30, 55, 0.18);
+  box-shadow: none;
   transform: translateX(100%);
   visibility: hidden;
   transition:
@@ -1120,14 +1119,16 @@ header h1 {
   height: 46px;
   border: 2px solid #fff;
   border-radius: 50%;
-  background: linear-gradient(145deg, #f69ac7, #df63a2);
-  box-shadow: 0 3px 12px rgba(211, 89, 151, .3);
+  background: linear-gradient(135deg, #fb76b8 0%, #ff8fc7 50%, #ff9ecd 100%);
+  box-shadow: none !important;
   cursor: pointer;
   transition: background .25s ease, transform .2s ease;
 }
 
 #navArea .toggle_btn:hover {
-  background: linear-gradient(145deg, #f5add0, #d94f93);
+  background: linear-gradient(135deg, #fb76b8 0%, #ff8fc7 50%, #ff9ecd 100%);
+  filter: brightness(0.95);
+  box-shadow: none !important;
 }
 
 #navArea .toggle_btn:active {
@@ -1197,7 +1198,7 @@ header h1 {
   background:
     radial-gradient(circle at 100% 0%, #ffe0ef 0, transparent 38%),
     linear-gradient(160deg, #fffaff, #fff2f8);
-  box-shadow: -8px 0 28px rgba(120, 56, 94, .18);
+  box-shadow: none;
   transform: translateX(100%);
   visibility: hidden;
   transition: transform .35s ease, visibility .35s ease;
@@ -1289,8 +1290,8 @@ header h1 {
 
 #navArea .toggle_btn:focus-visible,
 #navArea #siteMenu .menu-link:focus-visible {
-  outline: 3px solid #f2a0c6;
-  outline-offset: 3px;
+  outline: none;
+  box-shadow: none !important;
 }
 
 /* =========================================================
