@@ -312,7 +312,10 @@ const CARDS = [
   { id: "EP-040_R", name: "EP-040 R", rarity: "R", series: "promo", image: "images/cards/EP-040_R.webp" },
   { id: "EP-041_R", name: "EP-041 R", rarity: "R", series: "promo", image: "images/cards/EP-041_R.webp" },
   { id: "EP-042_PR", name: "EP-042 PR", rarity: "PR", series: "promo", image: "images/cards/EP-042_PR.webp" },
-
+  { id: "EP-050_N", name: "EP-050 N", rarity: "N", series: "promo", image: "images/cards/EP-050_N.webp" },
+  { id: "EP-051_N", name: "EP-051 N", rarity: "N", series: "promo", image: "images/cards/EP-051_N.webp" },
+  { id: "EP-052_N", name: "EP-052 N", rarity: "N", series: "promo", image: "images/cards/EP-052_N.webp" },
+  { id: "EP-076_N", name: "EP-076 N", rarity: "N", series: "promo", image: "images/cards/EP-076_N.webp" },
   // ========================================
   // パラレルカード
   //
